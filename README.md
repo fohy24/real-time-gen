@@ -13,6 +13,12 @@ This release ships one test character, **Mara**. She is synthetic: generated wit
 
 > Status: research code, working end to end on the author's machine. Expect hardcoded paths and rough edges (see [Known limitations](#known-limitations)). Issues and PRs are welcome.
 
+Demo:
+
+https://github.com/user-attachments/assets/1c445b1f-259a-4d4e-b859-370cf8ffd441
+
+
+
 ## What it does, measured
 
 All on an RTX 5070 Ti with a normal desktop running, at 320×576 (vertical). Full protocols and every run: [bench/results.md](bench/results.md).
