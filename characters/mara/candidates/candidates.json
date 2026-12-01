@@ -1,0 +1,26 @@
+{
+  "prompt": "A vertical realistic photograph of a woman in her late twenties in a photo studio, standing in front of a seamless plain light-grey paper backdrop that fills the entire background. The frame is cut at her waist: her head and shoulders fill the upper half of the image, with a little headroom above her hair. She faces the camera directly, centred, with a calm neutral expression, mouth closed, arms relaxed at her sides. She has shoulder-length wavy copper-auburn red hair with a soft side part, fair skin with prominent natural freckles across her nose and cheeks, bright green eyes and straight auburn eyebrows. She wears a chunky mustard-yellow knit crew-neck sweater and small gold hoop earrings. Lighting is soft and even from a large softbox to the left of the camera, out of frame, with gentle shadows on the right side of her face. There are no windows, objects, text or patterns anywhere. The overall composition is simple and symmetrical with a calm, natural mood, like a casting reference photo.",
+  "model": "qwen_image_2.1_int8_convrot.safetensors",
+  "text_encoder": "qwen3vl_8b_int8_convrot.safetensors",
+  "width": 960,
+  "height": 1728,
+  "steps": 30,
+  "seeds": {
+    "201": {
+      "file": "source_s201.png",
+      "secs": 21.3
+    },
+    "202": {
+      "file": "source_s202.png",
+      "secs": 20.0
+    },
+    "203": {
+      "file": "source_s203.png",
+      "secs": 20.1
+    },
+    "204": {
+      "file": "source_s204.png",
+      "secs": 20.1
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "tag": "p0_ll_576x320_lighttae_merged",
+  "aborted": false,
+  "pipeline": "longlive",
+  "width": 576,
+  "height": 320,
+  "vae": "lighttae",
+  "quant": "none",
+  "steps": "default",
+  "vace": false,
+  "first_frame": null,
+  "lora": null,
+  "merge_builtin_lora": true,
+  "chunks": 41,
+  "frames": 489,
+  "frames_per_chunk": 12,
+  "gen_fps": 14.91,
+  "chunk_p50_ms": 707.4,
+  "chunk_p95_ms": 785.2,
+  "ttff_cold_s": 1.351,
+  "ttff_warm_s": 0.612,
+  "switch_ms_median": 1218.4,
+  "load_s": 33.9,
+  "torch_peak_alloc_gib": 6.24,
+  "torch_peak_reserved_gib": 6.97,
+  "smi_used_before_mib": 2181,
+  "smi_used_loaded_mib": 6074,
+  "smi_used_peak_mib": 9887,
+  "te_mode": "bank",
+  "te_swaps": 0,
+  "te_swap_s_median": null,
+  "mem_stages": [
+    {
+      "stage": "loaded",
+      "alloc_gib": 8.94,
+      "reserved_gib": 9.61,
+      "smi_used_mib": 12135
+    },
+    {
+      "stage": "text_encoder_parked",
+      "alloc_gib": 2.7,
+      "reserved_gib": 3.38,
+      "smi_used_mib": 6074
+    },
+    {
+      "stage": "after_first_chunk",
+      "alloc_gib": 4.33,
+      "reserved_gib": 5.78,
+      "smi_used_mib": 8534
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.9.1+cu128"
+}

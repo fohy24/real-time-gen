@@ -1,0 +1,31 @@
+{
+ "tag": "e2e_A_4steps_nopacing",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": [
+  "rtg_honor_steps=true",
+  "rtg_pacing=false"
+ ],
+ "seconds": 60.0,
+ "sends": 14,
+ "ttff_s": 5.225,
+ "frames": 938,
+ "fps": 15.62,
+ "gap_median_ms": 63.9,
+ "gap_p95_ms": 67.3,
+ "gap_max_ms": 121.0,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  15.8,
+  15.9,
+  15.6,
+  15.6,
+  15.5,
+  15.4
+ ]
+}

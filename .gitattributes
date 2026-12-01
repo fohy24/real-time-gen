@@ -1,0 +1,5 @@
+# Text is stored and checked out with LF: the tools write LF, and the scripts under scripts/wsl run in WSL
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.npy binary

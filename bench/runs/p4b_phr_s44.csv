@@ -1,0 +1,135 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,716.9,12.55,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.199
+1,12,477.6,25.12,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.217
+2,12,473.5,25.34,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.225
+3,12,556.6,21.56,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.227
+4,12,605.5,19.82,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.229
+5,12,575.2,20.86,3.56,stands relaxed and looks at the camera,action,0,none,action,0,6.23
+6,12,724.2,16.57,4.31,nods slowly in agreement with a small smile,action,0,none,action,1,6.235
+7,12,573.6,20.92,5.06,nods slowly in agreement with a small smile,action,0,none,action,0,6.233
+8,12,569.8,21.06,5.81,nods slowly in agreement with a small smile,action,0,none,action,0,6.235
+9,12,570.0,21.05,6.56,nods slowly in agreement with a small smile,action,0,none,action,0,6.237
+10,12,623.2,19.26,7.31,nods slowly in agreement with a small smile,action,0,none,action,0,6.239
+11,12,642.3,18.68,8.06,nods slowly in agreement with a small smile,action,0,none,action,0,6.24
+12,12,636.0,18.87,8.81,nods slowly in agreement with a small smile,neutral,1,none,idle,1,6.245
+13,12,570.4,21.04,9.56,nods slowly in agreement with a small smile,neutral,0,none,idle,0,6.244
+14,12,591.8,20.28,10.31,nods slowly in agreement with a small smile,neutral,0,none,idle,0,6.244
+15,12,574.6,20.89,11.06,nods slowly in agreement with a small smile,neutral,0,none,idle,0,6.248
+16,12,605.3,19.82,11.81,nods slowly in agreement with a small smile,neutral,0,none,idle,0,6.247
+17,12,754.4,15.91,12.56,"turns her head to look to her left, then back at the camera",action,0,none,action,1,6.232
+18,12,591.3,20.29,13.31,"turns her head to look to her left, then back at the camera",action,0,none,action,0,6.229
+19,12,608.0,19.74,14.06,"turns her head to look to her left, then back at the camera",action,0,none,action,0,6.23
+20,12,623.4,19.25,14.81,"turns her head to look to her left, then back at the camera",action,0,none,action,0,6.231
+21,12,593.0,20.24,15.56,"turns her head to look to her left, then back at the camera",action,0,none,action,0,6.233
+22,12,591.0,20.31,16.31,"turns her head to look to her left, then back at the camera",action,0,none,action,0,6.234
+23,12,586.6,20.46,17.06,"turns her head to look to her left, then back at the camera",neutral,1,none,idle,1,6.239
+24,12,593.4,20.22,17.81,"turns her head to look to her left, then back at the camera",neutral,0,none,idle,0,6.237
+25,12,577.0,20.8,18.56,"turns her head to look to her left, then back at the camera",neutral,0,none,idle,0,6.238
+26,12,575.9,20.84,19.31,"turns her head to look to her left, then back at the camera",neutral,0,none,idle,0,6.241
+27,12,776.9,15.45,20.06,points towards the left side of the frame with her right hand,action,0,none,action,1,6.249
+28,12,627.8,19.11,20.81,points towards the left side of the frame with her right hand,action,0,none,action,0,6.247
+29,12,591.6,20.28,21.56,points towards the left side of the frame with her right hand,action,0,none,action,0,6.248
+30,12,571.7,20.99,22.31,points towards the left side of the frame with her right hand,action,0,none,action,0,6.251
+31,12,571.6,20.99,23.06,points towards the left side of the frame with her right hand,action,0,none,action,0,6.252
+32,12,594.3,20.19,23.81,points towards the left side of the frame with her right hand,action,0,none,action,0,6.255
+33,12,584.3,20.54,24.56,points towards the left side of the frame with her right hand,neutral,1,none,idle,1,6.26
+34,12,640.4,18.74,25.31,points towards the left side of the frame with her right hand,neutral,0,none,idle,0,6.23
+35,12,605.9,19.81,26.06,points towards the left side of the frame with her right hand,neutral,0,none,idle,0,6.232
+36,12,607.2,19.76,26.81,points towards the left side of the frame with her right hand,neutral,0,none,idle,0,6.232
+37,12,622.9,19.27,27.56,points towards the left side of the frame with her right hand,neutral,0,none,idle,0,6.235
+38,12,779.7,15.39,28.31,shrugs her shoulders with palms turned up and a puzzled expression,action,0,none,action,1,6.244
+39,12,604.6,19.85,29.06,shrugs her shoulders with palms turned up and a puzzled expression,action,0,none,action,0,6.241
+40,12,609.6,19.69,29.81,shrugs her shoulders with palms turned up and a puzzled expression,action,0,none,action,0,6.242
+41,12,568.3,21.12,30.56,shrugs her shoulders with palms turned up and a puzzled expression,action,0,none,action,0,6.245
+42,12,606.1,19.8,31.31,shrugs her shoulders with palms turned up and a puzzled expression,action,0,none,action,0,6.245
+43,12,571.9,20.98,32.06,shrugs her shoulders with palms turned up and a puzzled expression,action,0,none,action,0,6.248
+44,12,574.0,20.91,32.81,shrugs her shoulders with palms turned up and a puzzled expression,neutral,1,none,idle,1,6.254
+45,12,564.3,21.26,33.56,shrugs her shoulders with palms turned up and a puzzled expression,neutral,0,none,idle,0,6.253
+46,12,567.0,21.17,34.31,shrugs her shoulders with palms turned up and a puzzled expression,neutral,0,none,idle,0,6.253
+47,12,565.6,21.22,35.06,shrugs her shoulders with palms turned up and a puzzled expression,neutral,0,none,idle,0,6.256
+48,12,566.0,21.2,35.81,shrugs her shoulders with palms turned up and a puzzled expression,neutral,0,none,idle,0,6.257
+49,12,737.1,16.28,36.56,"nods her head up and down several times, saying yes",action,0,none,action,1,6.267
+50,12,585.0,20.51,37.31,"nods her head up and down several times, saying yes",action,0,none,action,0,6.264
+51,12,584.8,20.52,38.06,"nods her head up and down several times, saying yes",action,0,none,action,0,6.24
+52,12,565.7,21.21,38.81,"nods her head up and down several times, saying yes",action,0,none,action,0,6.24
+53,12,579.8,20.7,39.56,"nods her head up and down several times, saying yes",action,0,none,action,0,6.243
+54,12,604.1,19.86,40.31,"nods her head up and down several times, saying yes",action,0,none,action,0,6.243
+55,12,587.8,20.41,41.06,"nods her head up and down several times, saying yes",neutral,1,none,idle,1,6.249
+56,12,590.4,20.33,41.81,"nods her head up and down several times, saying yes",neutral,0,none,idle,0,6.248
+57,12,577.2,20.79,42.56,"nods her head up and down several times, saying yes",neutral,0,none,idle,0,6.248
+58,12,553.9,21.66,43.31,"nods her head up and down several times, saying yes",neutral,0,none,idle,0,6.25
+59,12,705.1,17.02,44.06,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,1,6.26
+60,12,528.3,22.71,44.81,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.258
+61,12,528.5,22.71,45.56,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.259
+62,12,527.5,22.75,46.31,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.261
+63,12,532.6,22.53,47.06,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.262
+64,12,570.5,21.03,47.81,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.265
+65,12,570.6,21.03,48.56,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.266
+66,12,590.5,20.32,49.31,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.268
+67,12,569.9,21.06,50.06,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.269
+68,12,583.1,20.58,50.81,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.244
+69,12,572.3,20.97,51.56,"slowly turns her head to her left until her face is in profile, then turns back to the camera",hold,0,none,hold,0,6.245
+70,12,742.2,16.17,52.31,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",action,0,none,action,1,6.255
+71,12,570.2,21.05,53.06,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",action,0,none,action,0,6.252
+72,12,586.5,20.46,53.81,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",action,0,none,action,0,6.253
+73,12,569.9,21.06,54.56,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",action,0,none,action,0,6.256
+74,12,566.8,21.17,55.31,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",action,0,none,action,0,6.257
+75,12,569.4,21.07,56.06,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",action,0,none,action,0,6.259
+76,12,573.4,20.93,56.81,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",neutral,1,none,idle,1,6.264
+77,12,568.9,21.09,57.56,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",neutral,0,none,idle,0,6.262
+78,12,590.0,20.34,58.31,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",neutral,0,none,idle,0,6.263
+79,12,569.7,21.06,59.06,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",neutral,0,none,idle,0,6.265
+80,12,588.0,20.41,59.81,"raises her right arm and points with her index finger to the left side of the frame, looking where she points",neutral,0,none,idle,0,6.267
+81,12,808.0,14.85,60.56,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",action,0,none,action,1,6.278
+82,12,591.9,20.27,61.31,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",action,0,none,action,0,6.276
+83,12,581.2,20.65,62.06,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",action,0,none,action,0,6.276
+84,12,575.3,20.86,62.81,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",action,0,none,action,0,6.278
+85,12,574.5,20.89,63.56,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",action,0,none,action,0,6.253
+86,12,581.8,20.62,64.31,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",action,0,none,action,0,6.253
+87,12,587.7,20.42,65.06,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",neutral,1,none,idle,1,6.259
+88,12,583.7,20.56,65.81,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",neutral,0,none,idle,0,6.255
+89,12,581.7,20.63,66.56,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",neutral,0,none,idle,0,6.258
+90,12,579.4,20.71,67.31,"shrugs, raising both shoulders and both open hands with palms up, as if saying I don't know",neutral,0,none,idle,0,6.259
+91,12,758.0,15.83,68.06,"nods vigorously, her chin dipping down and up",action,0,none,action,1,6.27
+92,12,579.4,20.71,68.81,"nods vigorously, her chin dipping down and up",action,0,none,action,0,6.267
+93,12,584.2,20.54,69.56,"nods vigorously, her chin dipping down and up",action,0,none,action,0,6.268
+94,12,583.9,20.55,70.31,"nods vigorously, her chin dipping down and up",action,0,none,action,0,6.27
+95,12,581.0,20.65,71.06,"nods vigorously, her chin dipping down and up",action,0,none,action,0,6.272
+96,12,571.4,21.0,71.81,"nods vigorously, her chin dipping down and up",action,0,none,action,0,6.274
+97,12,606.4,19.79,72.56,"nods vigorously, her chin dipping down and up",neutral,1,none,idle,1,6.278
+98,12,574.3,20.89,73.31,"nods vigorously, her chin dipping down and up",neutral,0,none,idle,0,6.276
+99,12,569.1,21.08,74.06,"nods vigorously, her chin dipping down and up",neutral,0,none,idle,0,6.278
+100,12,566.6,21.18,74.81,"nods vigorously, her chin dipping down and up",neutral,0,none,idle,0,6.28
+101,12,570.4,21.04,75.56,"nods vigorously, her chin dipping down and up",neutral,0,none,idle,0,6.281
+102,12,743.3,16.14,76.31,stretches her right arm out to the side and points off-screen to the left with her index finger,action,0,none,action,1,6.264
+103,12,570.9,21.02,77.06,stretches her right arm out to the side and points off-screen to the left with her index finger,action,0,none,action,0,6.262
+104,12,564.8,21.25,77.81,stretches her right arm out to the side and points off-screen to the left with her index finger,action,0,none,action,0,6.263
+105,12,563.3,21.3,78.56,stretches her right arm out to the side and points off-screen to the left with her index finger,action,0,none,action,0,6.264
+106,12,565.1,21.23,79.31,stretches her right arm out to the side and points off-screen to the left with her index finger,action,0,none,action,0,6.266
+107,12,570.2,21.04,80.06,stretches her right arm out to the side and points off-screen to the left with her index finger,action,0,none,action,0,6.268
+108,12,570.6,21.03,80.81,stretches her right arm out to the side and points off-screen to the left with her index finger,neutral,1,none,idle,1,6.274
+109,12,573.0,20.94,81.56,stretches her right arm out to the side and points off-screen to the left with her index finger,neutral,0,none,idle,0,6.271
+110,12,580.6,20.67,82.31,stretches her right arm out to the side and points off-screen to the left with her index finger,neutral,0,none,idle,0,6.273
+111,12,571.6,20.99,83.06,stretches her right arm out to the side and points off-screen to the left with her index finger,neutral,0,none,idle,0,6.274
+112,12,575.1,20.86,83.81,stretches her right arm out to the side and points off-screen to the left with her index finger,neutral,0,none,idle,0,6.276
+113,12,738.6,16.25,84.56,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,action,0,none,action,1,6.286
+114,12,582.0,20.62,85.31,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,action,0,none,action,0,6.284
+115,12,557.7,21.52,86.06,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,action,0,none,action,0,6.285
+116,12,549.4,21.84,86.81,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,action,0,none,action,0,6.287
+117,12,547.0,21.94,87.56,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,action,0,none,action,0,6.288
+118,12,550.1,21.81,88.31,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,action,0,none,action,0,6.291
+119,12,554.5,21.64,89.06,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,neutral,1,none,idle,1,6.27
+120,12,552.7,21.71,89.81,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,neutral,0,none,idle,0,6.266
+121,12,570.8,21.02,90.56,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,neutral,0,none,idle,0,6.267
+122,12,581.9,20.62,91.31,lifts both shoulders up to her ears and spreads both hands with palms up in a big shrug,neutral,0,none,idle,0,6.269
+123,12,759.9,15.79,92.06,"dips her head forward and lifts it back up, nodding yes",action,0,none,action,1,6.279
+124,12,571.0,21.02,92.81,"dips her head forward and lifts it back up, nodding yes",action,0,none,action,0,6.277
+125,12,572.2,20.97,93.56,"dips her head forward and lifts it back up, nodding yes",action,0,none,action,0,6.278
+126,12,570.0,21.05,94.31,"dips her head forward and lifts it back up, nodding yes",action,0,none,action,0,6.28
+127,12,572.1,20.97,95.06,"dips her head forward and lifts it back up, nodding yes",action,0,none,action,0,6.281
+128,12,567.6,21.14,95.81,"dips her head forward and lifts it back up, nodding yes",action,0,none,action,0,6.283
+129,12,575.4,20.86,96.56,"dips her head forward and lifts it back up, nodding yes",neutral,1,none,idle,1,6.289
+130,12,570.4,21.04,97.31,"dips her head forward and lifts it back up, nodding yes",neutral,0,none,idle,0,6.287
+131,12,569.6,21.07,98.06,"dips her head forward and lifts it back up, nodding yes",neutral,0,none,idle,0,6.288
+132,12,571.9,20.98,98.81,"dips her head forward and lifts it back up, nodding yes",neutral,0,none,idle,0,6.29
+133,12,576.1,20.83,99.56,"dips her head forward and lifts it back up, nodding yes",neutral,0,none,idle,0,6.291

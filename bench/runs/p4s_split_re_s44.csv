@@ -1,0 +1,84 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,647.0,13.91,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.29
+1,12,423.5,28.33,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.309
+2,12,460.5,26.06,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.315
+3,12,497.4,24.13,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.315
+4,12,501.4,23.94,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.316
+5,12,503.0,23.86,3.56,stands relaxed and looks at the camera,neutral,1,none,idle,1,6.32
+6,12,644.1,18.63,4.31,wearing a red leather jacket,action,0,pending,action,1,6.327
+7,12,502.2,23.9,5.06,wearing a red leather jacket,action,0,pending,action,0,6.323
+8,12,503.6,23.83,5.81,wearing a red leather jacket,action,0,pending,action,0,6.325
+9,12,502.9,23.86,6.56,wearing a red leather jacket,action,0,pending,action,0,6.327
+10,12,503.6,23.83,7.31,wearing a red leather jacket,action,0,pending,action,0,6.329
+11,12,502.8,23.87,8.06,wearing a red leather jacket,action,0,pending,action,0,6.331
+12,12,769.4,15.6,8.81,wearing a red leather jacket,release,0,drop,release,1,6.342
+13,12,590.3,20.33,9.56,wearing a red leather jacket,release,0,drop,release,0,6.337
+14,12,620.5,19.34,10.31,wearing a red leather jacket,neutral,1,drop,idle,1,6.348
+15,12,593.2,20.23,11.06,wearing a red leather jacket,neutral,0,drop,idle,0,6.344
+16,12,596.3,20.13,11.81,wearing a red leather jacket,neutral,0,drop,idle,0,6.347
+17,12,619.2,19.38,12.56,wearing a red leather jacket,neutral,0,drop,idle,0,6.323
+18,12,647.0,18.55,13.31,wearing a red leather jacket,neutral,0,refresh,idle,0,6.324
+19,12,501.0,23.95,14.06,wearing a red leather jacket,neutral,0,none,idle,0,6.325
+20,12,501.7,23.92,14.81,wearing a red leather jacket,neutral,0,none,idle,0,6.326
+21,12,501.4,23.93,15.56,wearing a red leather jacket,neutral,0,none,idle,0,6.327
+22,12,643.9,18.64,16.31,wave,action,0,none,action,1,6.338
+23,12,502.0,23.9,17.06,wave,action,0,none,action,0,6.334
+24,12,501.2,23.94,17.81,wave,action,0,none,action,0,6.335
+25,12,500.9,23.96,18.56,wave,action,0,none,action,0,6.336
+26,12,622.5,19.28,19.31,wave,release,0,none,release,1,6.343
+27,12,501.2,23.94,20.06,wave,release,0,none,release,0,6.338
+28,12,502.7,23.87,20.81,wave,neutral,1,none,idle,1,6.346
+29,12,501.1,23.95,21.56,wave,neutral,0,none,idle,0,6.342
+30,12,501.4,23.93,22.31,wave,neutral,0,none,idle,0,6.345
+31,12,811.0,14.8,23.06,in a sunny park,neutral,0,drop,idle,1,6.353
+32,12,626.2,19.16,23.81,in a sunny park,neutral,0,drop,idle,0,6.352
+33,12,630.6,19.03,24.56,in a sunny park,neutral,0,drop,idle,0,6.352
+34,12,631.9,18.99,25.31,in a sunny park,neutral,0,drop,idle,0,6.331
+35,12,631.5,19.0,26.06,in a sunny park,neutral,0,drop,idle,0,6.332
+36,12,634.3,18.92,26.81,in a sunny park,neutral,0,drop,idle,0,6.333
+37,12,514.5,23.32,27.56,in a sunny park,neutral,0,refresh,idle,0,6.334
+38,12,501.5,23.93,28.31,in a sunny park,neutral,0,none,idle,0,6.335
+39,12,501.7,23.92,29.06,in a sunny park,neutral,0,none,idle,0,6.337
+40,12,501.2,23.94,29.81,in a sunny park,neutral,0,none,idle,0,6.338
+41,12,500.9,23.95,30.56,in a sunny park,neutral,0,none,idle,0,6.34
+42,12,501.0,23.95,31.31,in a sunny park,neutral,0,none,idle,0,6.342
+43,12,501.7,23.92,32.06,in a sunny park,neutral,0,none,idle,0,6.343
+44,12,501.3,23.94,32.81,in a sunny park,neutral,0,none,idle,0,6.345
+45,12,501.5,23.93,33.56,in a sunny park,neutral,0,none,idle,0,6.347
+46,12,501.6,23.92,34.31,in a sunny park,neutral,0,none,idle,0,6.348
+47,12,642.7,18.67,35.06,laugh,action,0,none,action,1,6.358
+48,12,501.4,23.93,35.81,laugh,action,0,none,action,0,6.356
+49,12,501.3,23.94,36.56,laugh,action,0,none,action,0,6.358
+50,12,500.6,23.97,37.31,laugh,action,0,none,action,0,6.359
+51,12,503.0,23.86,38.06,laugh,neutral,1,none,idle,1,6.339
+52,12,501.6,23.92,38.81,laugh,neutral,0,none,idle,0,6.337
+53,12,501.7,23.92,39.56,laugh,neutral,0,none,idle,0,6.337
+54,12,500.8,23.96,40.31,laugh,neutral,0,none,idle,0,6.338
+55,12,502.6,23.88,41.06,laugh,neutral,0,none,idle,0,6.339
+56,12,501.5,23.93,41.81,laugh,neutral,0,none,idle,0,6.341
+57,12,762.1,15.75,42.56,wearing a blue denim shirt,action,0,drop,action,1,6.35
+58,12,590.8,20.31,43.31,wearing a blue denim shirt,action,0,drop,action,0,6.349
+59,12,589.3,20.36,44.06,wearing a blue denim shirt,action,0,drop,action,0,6.349
+60,12,587.1,20.44,44.81,wearing a blue denim shirt,action,0,drop,action,0,6.352
+61,12,592.5,20.25,45.56,wearing a blue denim shirt,action,0,drop,action,0,6.353
+62,12,593.9,20.21,46.31,wearing a blue denim shirt,action,0,drop,action,0,6.355
+63,12,739.4,16.23,47.06,wearing a blue denim shirt,release,0,refresh,release,1,6.365
+64,12,501.7,23.92,47.81,wearing a blue denim shirt,release,0,none,release,0,6.362
+65,12,524.2,22.89,48.56,wearing a blue denim shirt,neutral,1,none,idle,1,6.37
+66,12,501.1,23.95,49.31,wearing a blue denim shirt,neutral,0,none,idle,0,6.369
+67,12,501.6,23.92,50.06,wearing a blue denim shirt,neutral,0,none,idle,0,6.37
+68,12,501.2,23.94,50.81,wearing a blue denim shirt,neutral,0,none,idle,0,6.347
+69,12,501.6,23.92,51.56,wearing a blue denim shirt,neutral,0,none,idle,0,6.348
+70,12,501.5,23.93,52.31,wearing a blue denim shirt,neutral,0,none,idle,0,6.349
+71,12,501.5,23.93,53.06,wearing a blue denim shirt,neutral,0,none,idle,0,6.35
+72,12,501.3,23.94,53.81,wearing a blue denim shirt,neutral,0,none,idle,0,6.352
+73,12,650.9,18.44,54.56,cross your arms,action,0,none,action,1,6.362
+74,12,517.4,23.19,55.31,cross your arms,action,0,none,action,0,6.359
+75,12,515.9,23.26,56.06,cross your arms,action,0,none,action,0,6.36
+76,12,515.5,23.28,56.81,cross your arms,action,0,none,action,0,6.361
+77,12,514.9,23.31,57.56,cross your arms,action,0,none,action,0,6.363
+78,12,658.3,18.23,58.31,cross your arms,release,0,none,release,1,6.372
+79,12,511.8,23.45,59.06,cross your arms,release,0,none,release,0,6.37
+80,12,513.0,23.39,59.81,cross your arms,neutral,1,none,idle,1,6.375
+81,12,510.4,23.51,60.56,cross your arms,neutral,0,none,idle,0,6.373
+82,12,510.8,23.49,61.31,cross your arms,neutral,0,none,idle,0,6.374

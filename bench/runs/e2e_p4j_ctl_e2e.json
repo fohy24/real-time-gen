@@ -1,0 +1,29 @@
+{
+ "tag": "e2e_p4j_ctl",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": null,
+ "seconds": 75.0,
+ "sends": 10,
+ "ttff_s": 0.86,
+ "frames": 2331,
+ "fps": 31.07,
+ "gap_median_ms": 32.1,
+ "gap_p95_ms": 34.5,
+ "gap_max_ms": 80.1,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  30.6,
+  31.2,
+  31.2,
+  30.9,
+  31.1,
+  31.3,
+  31.2
+ ]
+}

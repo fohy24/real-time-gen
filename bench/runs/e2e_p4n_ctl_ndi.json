@@ -1,0 +1,13 @@
+{
+ "source": "<COMPUTER> (rtg-character)",
+ "xres": 320,
+ "yres": 576,
+ "declared_fps": 32.0,
+ "frames": 1876,
+ "seconds": 60.01,
+ "fps": 31.25,
+ "gap_median_ms": 31.2,
+ "gap_p95_ms": 32.2,
+ "gap_max_ms": 209.9,
+ "stalls_over_100ms": 7
+}

@@ -1,0 +1,7 @@
+action,sent,t0,dur,success,onset_s,peak,release_s,motion
+point,point to the left,4.31,3.0,0,,0.72,0.81,0.14
+point,point to the right,11.06,3.0,1,0.62,0.87,0.0,0.19
+point,point to the left,18.56,3.0,0,,0.74,0.75,0.17
+point,point to the right,25.31,3.0,0,,0.78,1.0,0.16
+point,point at the camera,32.06,3.0,0,,0.77,1.0,0.14
+point,point to the left,39.56,3.0,1,0.62,0.86,0.81,0.16

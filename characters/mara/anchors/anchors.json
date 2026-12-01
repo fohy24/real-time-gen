@@ -1,0 +1,38 @@
+{
+  "source": {
+    "image": "source.png",
+    "tokens": "source_tokens.npy",
+    "reference": true,
+    "sim_to_source": 0.9722,
+    "yaw": 3.3,
+    "subject_fraction": 0.521,
+    "subject_tokens": 378
+  },
+  "v01_three_quarter_left": {
+    "image": "v01_three_quarter_left.png",
+    "tokens": "v01_three_quarter_left_tokens.npy",
+    "reference": true,
+    "sim_to_source": 0.7279,
+    "yaw": -35.7,
+    "subject_fraction": 0.527,
+    "subject_tokens": 380
+  },
+  "v02_three_quarter_right": {
+    "image": "v02_three_quarter_right.png",
+    "tokens": "v02_three_quarter_right_tokens.npy",
+    "reference": true,
+    "sim_to_source": 0.8085,
+    "yaw": 33.5,
+    "subject_fraction": 0.516,
+    "subject_tokens": 372
+  },
+  "e01_smile_teeth": {
+    "image": "e01_smile_teeth.png",
+    "tokens": "e01_smile_teeth_tokens.npy",
+    "reference": true,
+    "sim_to_source": 0.7669,
+    "yaw": 2.5,
+    "subject_fraction": 0.519,
+    "subject_tokens": 376
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "session_head",
+  "description": "Head-motion prompt following (Phase 2 follow-up): user-style commands vs caption-style descriptions of head turns, each 5 s with 3 s idle between, played once (52 s). Scored by head yaw (bench/head_turn.py).",
+  "loop": false,
+  "steps": [
+    {"name": "idle", "seconds": 4, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "rotate_ccw_user", "seconds": 5, "action": "rotate the head counterclockwise"},
+    {"name": "idle", "seconds": 3, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "turn_left_caption", "seconds": 5, "action": "slowly turns their head to their left until their face is in profile, looking away from the camera"},
+    {"name": "idle", "seconds": 3, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "turn_right_caption", "seconds": 5, "action": "slowly turns their head to their right until their face is in profile, looking away from the camera"},
+    {"name": "idle", "seconds": 3, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "over_shoulder", "seconds": 5, "action": "turns their body away from the camera and looks back over their left shoulder"},
+    {"name": "idle", "seconds": 3, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "tilt_user", "seconds": 5, "action": "tilt the head to the side"},
+    {"name": "idle", "seconds": 3, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "rotate_cw_user", "seconds": 5, "action": "rotate the head clockwise"},
+    {"name": "idle", "seconds": 3, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"}
+  ]
+}

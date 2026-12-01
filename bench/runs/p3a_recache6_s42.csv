@@ -1,0 +1,82 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,3782.7,2.38,0.0,stands relaxed and looks at the camera,action,0,none,action,0,5.842
+1,12,623.3,19.25,0.56,stands relaxed and looks at the camera,action,0,none,action,0,5.84
+2,12,654.3,18.34,1.31,stands relaxed and looks at the camera,action,0,none,action,0,5.84
+3,12,732.4,16.38,2.06,stands relaxed and looks at the camera,action,0,none,action,0,5.841
+4,12,784.9,15.29,2.81,stands relaxed and looks at the camera,action,0,none,action,0,5.841
+5,12,1080.8,11.1,3.56,waves at the camera with her right hand and smiles,action,0,none,action,1,5.848
+6,12,774.8,15.49,4.31,waves at the camera with her right hand and smiles,action,0,none,action,0,5.844
+7,12,775.5,15.47,5.06,waves at the camera with her right hand and smiles,action,0,none,action,0,5.844
+8,12,777.7,15.43,5.81,waves at the camera with her right hand and smiles,action,0,none,action,0,5.844
+9,12,781.4,15.36,6.56,waves at the camera with her right hand and smiles,neutral,1,none,idle,1,5.848
+10,12,776.5,15.45,7.31,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.844
+11,12,776.6,15.45,8.06,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.844
+12,12,776.1,15.46,8.81,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.844
+13,12,1094.2,10.97,9.56,nods twice,action,0,none,action,1,5.853
+14,12,776.7,15.45,10.31,nods twice,action,0,none,action,0,5.848
+15,12,780.9,15.37,11.06,nods twice,action,0,none,action,0,5.848
+16,12,790.4,15.18,11.81,nods twice,action,0,none,action,0,5.848
+17,12,786.8,15.25,12.56,nods twice,action,0,none,action,0,5.848
+18,12,787.4,15.24,13.31,nods twice,action,0,none,action,0,5.848
+19,12,1104.6,10.86,14.06,keeps waving,hold,0,none,hold,1,5.857
+20,12,788.0,15.23,14.81,keeps waving,hold,0,none,hold,0,5.852
+21,12,786.8,15.25,15.56,keeps waving,hold,0,none,hold,0,5.853
+22,12,783.2,15.32,16.31,keeps waving,hold,0,none,hold,0,5.852
+23,12,785.7,15.27,17.06,keeps waving,hold,0,none,hold,0,5.853
+24,12,780.1,15.38,17.81,keeps waving,hold,0,none,hold,0,5.853
+25,12,785.1,15.28,18.56,keeps waving,hold,0,none,hold,0,5.853
+26,12,781.4,15.36,19.31,keeps waving,hold,0,none,hold,0,5.852
+27,12,1065.6,11.26,20.06,stop,neutral,0,none,idle,1,5.857
+28,12,778.2,15.42,20.81,stop,neutral,0,none,idle,0,5.852
+29,12,778.9,15.41,21.56,stop,neutral,0,none,idle,0,5.853
+30,12,782.8,15.33,22.31,stop,neutral,0,none,idle,0,5.852
+31,12,1137.3,10.55,23.06,wearing a red leather jacket,neutral,0,drop,idle,1,5.861
+32,12,818.4,14.66,23.81,wearing a red leather jacket,neutral,0,drop,idle,0,5.856
+33,12,814.0,14.74,24.56,wearing a red leather jacket,neutral,0,drop,idle,0,5.857
+34,12,814.7,14.73,25.31,wearing a red leather jacket,neutral,0,drop,idle,0,5.857
+35,12,812.8,14.76,26.06,wearing a red leather jacket,neutral,0,drop,idle,0,5.857
+36,12,817.2,14.68,26.81,wearing a red leather jacket,neutral,0,drop,idle,0,5.857
+37,12,792.6,15.14,27.56,wearing a red leather jacket,neutral,0,refresh,idle,0,5.857
+38,12,778.2,15.42,28.31,wearing a red leather jacket,neutral,0,none,idle,0,5.857
+39,12,1085.7,11.05,29.06,laughs,action,0,none,action,1,5.866
+40,12,779.1,15.4,29.81,laughs,action,0,none,action,0,5.861
+41,12,780.0,15.38,30.56,laughs,action,0,none,action,0,5.862
+42,12,779.0,15.4,31.31,laughs,action,0,none,action,0,5.861
+43,12,784.4,15.3,32.06,laughs,neutral,1,none,idle,1,5.866
+44,12,779.7,15.39,32.81,laughs,neutral,0,none,idle,0,5.861
+45,12,778.4,15.42,33.56,laughs,neutral,0,none,idle,0,5.861
+46,12,779.3,15.4,34.31,laughs,neutral,0,none,idle,0,5.861
+47,12,1129.5,10.62,35.06,in a sunny park,neutral,0,drop,idle,1,5.869
+48,12,816.3,14.7,35.81,in a sunny park,neutral,0,drop,idle,0,5.865
+49,12,816.7,14.69,36.56,in a sunny park,neutral,0,drop,idle,0,5.865
+50,12,814.7,14.73,37.31,in a sunny park,neutral,0,drop,idle,0,5.865
+51,12,817.2,14.68,38.06,in a sunny park,neutral,0,drop,idle,0,5.865
+52,12,819.8,14.64,38.81,in a sunny park,neutral,0,drop,idle,0,5.865
+53,12,795.0,15.09,39.56,in a sunny park,neutral,0,refresh,idle,0,5.865
+54,12,787.9,15.23,40.31,in a sunny park,neutral,0,none,idle,0,5.865
+55,12,1099.8,10.91,41.06,claps her hands,action,0,none,action,1,5.874
+56,12,784.2,15.3,41.81,claps her hands,action,0,none,action,0,5.868
+57,12,786.9,15.25,42.56,claps her hands,action,0,none,action,0,5.87
+58,12,790.4,15.18,43.31,claps her hands,action,0,none,action,0,5.868
+59,12,792.2,15.15,44.06,claps her hands,neutral,1,none,idle,1,5.873
+60,12,786.3,15.26,44.81,claps her hands,neutral,0,none,idle,0,5.869
+61,12,787.8,15.23,45.56,claps her hands,neutral,0,none,idle,0,5.869
+62,12,784.0,15.31,46.31,claps her hands,neutral,0,none,idle,0,5.869
+63,12,1090.7,11.0,47.06,crosses her arms,action,0,none,action,1,5.878
+64,12,782.3,15.34,47.81,crosses her arms,action,0,none,action,0,5.872
+65,12,779.5,15.4,48.56,crosses her arms,action,0,none,action,0,5.874
+66,12,782.3,15.34,49.31,crosses her arms,action,0,none,action,0,5.872
+67,12,780.4,15.38,50.06,crosses her arms,action,0,none,action,0,5.874
+68,12,787.9,15.23,50.81,crosses her arms,neutral,1,none,idle,1,5.877
+69,12,779.7,15.39,51.56,crosses her arms,neutral,0,none,idle,0,5.874
+70,12,777.5,15.43,52.31,crosses her arms,neutral,0,none,idle,0,5.872
+71,12,1086.7,11.04,53.06,waves at the camera with her right hand and smiles,action,0,none,action,1,5.882
+72,12,778.3,15.42,53.81,waves at the camera with her right hand and smiles,action,0,none,action,0,5.876
+73,12,780.4,15.38,54.56,waves at the camera with her right hand and smiles,action,0,none,action,0,5.878
+74,12,784.3,15.3,55.31,waves at the camera with her right hand and smiles,action,0,none,action,0,5.876
+75,12,783.9,15.31,56.06,waves at the camera with her right hand and smiles,neutral,1,none,idle,1,5.882
+76,12,780.1,15.38,56.81,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.876
+77,12,781.5,15.35,57.56,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.877
+78,12,781.6,15.35,58.31,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.876
+79,12,778.1,15.42,59.06,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.877
+80,12,777.9,15.43,59.81,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,5.876

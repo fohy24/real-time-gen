@@ -1,0 +1,102 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,702.9,12.8,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.288
+1,12,444.3,27.01,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.307
+2,12,480.8,24.96,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.313
+3,12,522.7,22.96,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.313
+4,12,529.9,22.65,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.314
+5,12,527.5,22.75,3.56,stands relaxed and looks at the camera,neutral,1,none,idle,1,6.318
+6,12,654.1,18.35,4.31,wave,action,0,none,action,1,6.322
+7,12,525.7,22.83,5.06,wave,action,0,none,action,0,6.316
+8,12,524.3,22.89,5.81,wave,action,0,none,action,0,6.319
+9,12,524.2,22.89,6.56,wave,action,0,none,action,0,6.32
+10,12,651.8,18.41,7.31,wave,release,0,none,release,1,6.327
+11,12,524.5,22.88,8.06,wave,release,0,none,release,0,6.324
+12,12,525.1,22.85,8.81,wave,neutral,1,none,idle,1,6.331
+13,12,525.1,22.85,9.56,wave,neutral,0,none,idle,0,6.327
+14,12,525.1,22.85,10.31,wave,neutral,0,none,idle,0,6.329
+15,12,652.9,18.38,11.06,nod,action,0,none,action,1,6.334
+16,12,531.2,22.59,11.81,nod,action,0,none,action,0,6.333
+17,12,534.4,22.46,12.56,nod,action,0,none,action,0,6.308
+18,12,524.1,22.9,13.31,nod,action,0,none,action,0,6.31
+19,12,524.1,22.89,14.06,nod,neutral,1,none,idle,1,6.314
+20,12,524.1,22.9,14.81,nod,neutral,0,none,idle,0,6.312
+21,12,523.3,22.93,15.56,nod,neutral,0,none,idle,0,6.313
+22,12,523.9,22.91,16.31,nod,neutral,0,none,idle,0,6.314
+23,12,523.6,22.92,17.06,nod,neutral,0,none,idle,0,6.316
+24,12,523.3,22.93,17.81,nod,neutral,0,none,idle,0,6.318
+25,12,658.3,18.23,18.56,laugh,action,0,none,action,1,6.323
+26,12,530.3,22.63,19.31,laugh,action,0,none,action,0,6.321
+27,12,530.2,22.63,20.06,laugh,action,0,none,action,0,6.322
+28,12,530.3,22.63,20.81,laugh,action,0,none,action,0,6.324
+29,12,531.5,22.58,21.56,laugh,neutral,1,none,idle,1,6.33
+30,12,527.8,22.74,22.31,laugh,neutral,0,none,idle,0,6.328
+31,12,528.7,22.7,23.06,laugh,neutral,0,none,idle,0,6.33
+32,12,525.5,22.83,23.81,laugh,neutral,0,none,idle,0,6.332
+33,12,526.7,22.78,24.56,laugh,neutral,0,none,idle,0,6.333
+34,12,659.0,18.21,25.31,look to the left,action,0,none,action,1,6.312
+35,12,530.0,22.64,26.06,look to the left,action,0,none,action,0,6.308
+36,12,535.2,22.42,26.81,look to the left,action,0,none,action,0,6.31
+37,12,531.5,22.58,27.56,look to the left,action,0,none,action,0,6.311
+38,12,532.6,22.53,28.31,look to the left,action,0,none,action,0,6.313
+39,12,532.7,22.52,29.06,look to the left,neutral,1,none,idle,1,6.319
+40,12,532.5,22.54,29.81,look to the left,neutral,0,none,idle,0,6.316
+41,12,534.6,22.44,30.56,look to the left,neutral,0,none,idle,0,6.318
+42,12,531.2,22.59,31.31,look to the left,neutral,0,none,idle,0,6.32
+43,12,657.1,18.26,32.06,cross your arms,action,0,none,action,1,6.326
+44,12,528.6,22.7,32.81,cross your arms,action,0,none,action,0,6.323
+45,12,531.7,22.57,33.56,cross your arms,action,0,none,action,0,6.325
+46,12,530.7,22.61,34.31,cross your arms,action,0,none,action,0,6.327
+47,12,529.6,22.66,35.06,cross your arms,action,0,none,action,0,6.327
+48,12,656.9,18.27,35.81,cross your arms,release,0,none,release,1,6.335
+49,12,530.0,22.64,36.56,cross your arms,release,0,none,release,0,6.331
+50,12,530.6,22.62,37.31,cross your arms,neutral,1,none,idle,1,6.337
+51,12,529.4,22.67,38.06,cross your arms,neutral,0,none,idle,0,6.308
+52,12,531.9,22.56,38.81,cross your arms,neutral,0,none,idle,0,6.31
+53,12,658.7,18.22,39.56,clap your hands,action,0,none,action,1,6.314
+54,12,530.8,22.61,40.31,clap your hands,action,0,none,action,0,6.312
+55,12,529.5,22.66,41.06,clap your hands,action,0,none,action,0,6.313
+56,12,529.7,22.66,41.81,clap your hands,action,0,none,action,0,6.315
+57,12,658.4,18.23,42.56,clap your hands,release,0,none,release,1,6.32
+58,12,529.3,22.67,43.31,clap your hands,release,0,none,release,0,6.319
+59,12,530.7,22.61,44.06,clap your hands,neutral,1,none,idle,1,6.324
+60,12,525.9,22.82,44.81,clap your hands,neutral,0,none,idle,0,6.323
+61,12,522.5,22.97,45.56,clap your hands,neutral,0,none,idle,0,6.324
+62,12,650.2,18.46,46.31,point to the left,action,0,none,action,1,6.329
+63,12,522.7,22.96,47.06,point to the left,action,0,none,action,0,6.326
+64,12,525.2,22.85,47.81,point to the left,action,0,none,action,0,6.328
+65,12,524.2,22.89,48.56,point to the left,action,0,none,action,0,6.329
+66,12,651.6,18.42,49.31,point to the left,release,0,none,release,1,6.336
+67,12,524.5,22.88,50.06,point to the left,release,0,none,release,0,6.333
+68,12,524.9,22.86,50.81,point to the left,neutral,1,none,idle,1,6.313
+69,12,530.9,22.6,51.56,point to the left,neutral,0,none,idle,0,6.31
+70,12,531.1,22.59,52.31,point to the left,neutral,0,none,idle,0,6.312
+71,12,658.0,18.24,53.06,shrug,action,0,none,action,1,6.316
+72,12,537.5,22.32,53.81,shrug,action,0,none,action,0,6.314
+73,12,542.9,22.1,54.56,shrug,action,0,none,action,0,6.315
+74,12,538.0,22.3,55.31,shrug,action,0,none,action,0,6.317
+75,12,669.7,17.92,56.06,shrug,release,0,none,release,1,6.322
+76,12,538.3,22.29,56.81,shrug,release,0,none,release,0,6.32
+77,12,539.8,22.23,57.56,shrug,neutral,1,none,idle,1,6.326
+78,12,534.9,22.43,58.31,shrug,neutral,0,none,idle,0,6.324
+79,12,534.0,22.47,59.06,shrug,neutral,0,none,idle,0,6.326
+80,12,532.3,22.54,59.81,shrug,neutral,0,none,idle,0,6.328
+81,12,659.9,18.19,60.56,drink some coffee,action,0,none,action,1,6.333
+82,12,578.2,20.75,61.31,drink some coffee,action,0,none,action,0,6.331
+83,12,599.6,20.01,62.06,drink some coffee,action,0,none,action,0,6.332
+84,12,578.4,20.75,62.81,drink some coffee,action,0,none,action,0,6.334
+85,12,540.7,22.19,63.56,drink some coffee,action,0,none,action,0,6.309
+86,12,537.3,22.33,64.31,drink some coffee,action,0,none,action,0,6.31
+87,12,664.7,18.05,65.06,drink some coffee,release,0,none,release,1,6.314
+88,12,572.4,20.97,65.81,drink some coffee,release,0,none,release,0,6.312
+89,12,561.8,21.36,66.56,drink some coffee,neutral,1,none,idle,1,6.317
+90,12,648.1,18.52,67.31,scratch your head,action,0,none,action,1,6.32
+91,12,524.9,22.86,68.06,scratch your head,action,0,none,action,0,6.315
+92,12,528.0,22.73,68.81,scratch your head,action,0,none,action,0,6.319
+93,12,526.0,22.81,69.56,scratch your head,action,0,none,action,0,6.319
+94,12,522.7,22.96,70.31,scratch your head,action,0,none,action,0,6.322
+95,12,647.9,18.52,71.06,scratch your head,release,0,none,release,1,6.327
+96,12,523.5,22.92,71.81,scratch your head,release,0,none,release,0,6.327
+97,12,525.2,22.85,72.56,scratch your head,neutral,1,none,idle,1,6.329
+98,12,526.1,22.81,73.31,scratch your head,neutral,0,none,idle,0,6.329
+99,12,534.1,22.47,74.06,scratch your head,neutral,0,none,idle,0,6.329
+100,12,545.4,22.0,74.81,scratch your head,neutral,0,none,idle,0,6.332

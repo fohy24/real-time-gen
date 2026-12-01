@@ -1,0 +1,14 @@
+{
+ "smi_before_mib": 3318,
+ "load_peak_alloc_gib": 4.74,
+ "load_peak_reserved_gib": 5.26,
+ "loaded_alloc_gib": 4.46,
+ "loaded_reserved_gib": 5.05,
+ "smi_loaded_mib": 8533,
+ "smi_load_peak_mib": 8657,
+ "stream_peak_alloc_gib": 7.42,
+ "stream_peak_reserved_gib": 8.14,
+ "end_reserved_gib": 8.14,
+ "smi_run_peak_mib": 11935,
+ "smi_peak_minus_before_mib": 8617
+}

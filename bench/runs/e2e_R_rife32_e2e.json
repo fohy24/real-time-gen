@@ -1,0 +1,28 @@
+{
+ "tag": "e2e_R_rife32",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": null,
+ "seconds": 60.0,
+ "sends": 14,
+ "ttff_s": 0.891,
+ "frames": 1859,
+ "fps": 30.98,
+ "gap_median_ms": 32.4,
+ "gap_p95_ms": 41.7,
+ "gap_max_ms": 100.6,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  30.8,
+  30.8,
+  31.2,
+  31.1,
+  30.9,
+  31.1
+ ]
+}

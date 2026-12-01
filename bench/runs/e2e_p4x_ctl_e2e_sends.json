@@ -1,0 +1,57 @@
+{
+ "sends": [
+  [
+   0.0,
+   "stands relaxed and looks at the camera"
+  ],
+  [
+   4.0019,
+   "wave"
+  ],
+  [
+   11.003,
+   "nod"
+  ],
+  [
+   18.0024,
+   "laugh"
+  ],
+  [
+   25.0033,
+   "look to the left"
+  ],
+  [
+   32.0023,
+   "cross your arms"
+  ],
+  [
+   39.0028,
+   "clap your hands"
+  ],
+  [
+   46.002,
+   "point to the left"
+  ],
+  [
+   53.0028,
+   "shrug"
+  ],
+  [
+   60.0019,
+   "drink some coffee"
+  ],
+  [
+   67.0025,
+   "scratch your head"
+  ]
+ ],
+ "load": {
+  "height": 576,
+  "width": 320,
+  "vace_enabled": false,
+  "vace_context_scale": 1
+ },
+ "set": [
+  "output_sinks={\"ndi\":{\"enabled\":true,\"name\":\"rtg-character\"}}"
+ ]
+}

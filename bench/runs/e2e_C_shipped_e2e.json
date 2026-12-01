@@ -1,0 +1,26 @@
+{
+ "tag": "e2e_C_shipped",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": null,
+ "seconds": 45.0,
+ "sends": 11,
+ "ttff_s": 0.902,
+ "frames": 709,
+ "fps": 15.74,
+ "gap_median_ms": 63.3,
+ "gap_p95_ms": 66.8,
+ "gap_max_ms": 187.6,
+ "stalls_over_150ms": 1,
+ "stall_time_s": 0.13,
+ "fps_per_10s": [
+  15.6,
+  15.8,
+  15.8,
+  15.8
+ ]
+}

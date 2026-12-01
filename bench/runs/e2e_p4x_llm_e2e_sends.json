@@ -1,0 +1,39 @@
+{
+ "sends": [
+  [
+   0.0,
+   "stands relaxed and looks at the camera"
+  ],
+  [
+   5.0018,
+   "do a little dance"
+  ],
+  [
+   13.0005,
+   "look surprised"
+  ],
+  [
+   21.0009,
+   "you're freezing"
+  ],
+  [
+   29.0008,
+   "give a thumbs up"
+  ],
+  [
+   37.0009,
+   "do a little dance"
+  ],
+  [
+   45.0009,
+   "wave"
+  ]
+ ],
+ "load": {
+  "height": 576,
+  "width": 320,
+  "vace_enabled": false,
+  "vace_context_scale": 1
+ },
+ "set": null
+}

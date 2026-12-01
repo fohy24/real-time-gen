@@ -1,0 +1,11 @@
+action,sent,t0,dur,success,onset_s,peak,release_s,motion
+wave,wave,4.0,4.0,0,,-3.0,0.27,0.02
+nod,nod,11.0,4.0,0,,0.49,,0.05
+laugh,laugh,18.0,4.0,1,3.14,0.29,0.71,0.17
+look,look to the left,25.0,4.75,1,3.08,35.83,,0.07
+arms_crossed,cross your arms,32.0,4.75,1,2.52,0.84,,0.08
+clap,clap your hands,39.0,4.0,1,2.88,0.16,0.23,0.14
+point,point to the left,46.0,4.0,0,,0.76,,0.05
+shrug,shrug,53.0,4.0,1,3.2,0.16,1.49,0.29
+drink,drink some coffee,60.0,5.5,1,2.19,0.44,,0.11
+scratch_head,scratch your head,67.0,4.75,1,4.82,-0.37,,0.14

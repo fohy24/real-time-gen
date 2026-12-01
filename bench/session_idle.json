@@ -1,0 +1,8 @@
+{
+  "name": "session_idle",
+  "description": "Control: the idle prompt only, no prompt switches. Separates drift caused by action switches from drift that happens anyway.",
+  "loop": true,
+  "steps": [
+    {"name": "idle", "seconds": 8, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "smi_before_mib": 2799,
+ "load_peak_alloc_gib": 7.4,
+ "load_peak_reserved_gib": 8.17,
+ "loaded_alloc_gib": 6.18,
+ "loaded_reserved_gib": 8.17,
+ "smi_loaded_mib": 11463,
+ "smi_load_peak_mib": 0,
+ "te_page_locked": "240/240 registered in place",
+ "rss_gib": 9.04,
+ "stream_peak_alloc_gib": 7.44,
+ "stream_peak_reserved_gib": 8.17,
+ "end_reserved_gib": 8.17,
+ "smi_run_peak_mib": 0,
+ "smi_peak_minus_before_mib": null,
+ "first_chunk_ms": 667.7,
+ "warmup_s": 5.95,
+ "avg_fps_after_first": 20.17
+}

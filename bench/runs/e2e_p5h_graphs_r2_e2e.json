@@ -1,0 +1,29 @@
+{
+ "tag": "e2e_p5h_graphs_r2",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": null,
+ "seconds": 75.0,
+ "sends": 10,
+ "ttff_s": 0.969,
+ "frames": 2340,
+ "fps": 31.19,
+ "gap_median_ms": 32.0,
+ "gap_p95_ms": 33.7,
+ "gap_max_ms": 125.2,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  30.8,
+  31.3,
+  31.4,
+  31.2,
+  31.3,
+  31.3,
+  31.1
+ ]
+}

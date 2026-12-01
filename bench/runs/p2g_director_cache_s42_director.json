@@ -1,0 +1,661 @@
+{
+ "log": [
+  {
+   "chunk": 0,
+   "sent": "stands relaxed and looks at the camera",
+   "kind": "action",
+   "chunks": 5,
+   "outfit": "wearing a chunky mustard-yellow knit sweater and small gold hoop earrings",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 5,
+   "sent": "waves at the camera with her right hand and smiles",
+   "kind": "action",
+   "chunks": 4,
+   "outfit": "wearing a chunky mustard-yellow knit sweater and small gold hoop earrings",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 13,
+   "sent": "nods twice",
+   "kind": "action",
+   "chunks": 8,
+   "outfit": "wearing a chunky mustard-yellow knit sweater and small gold hoop earrings",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 19,
+   "sent": "keeps waving",
+   "kind": "action",
+   "chunks": null,
+   "outfit": "wearing a chunky mustard-yellow knit sweater and small gold hoop earrings",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 27,
+   "sent": "stop",
+   "kind": "neutral",
+   "chunks": null,
+   "outfit": "wearing a chunky mustard-yellow knit sweater and small gold hoop earrings",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 31,
+   "sent": "wearing a red leather jacket",
+   "kind": "outfit",
+   "chunks": null,
+   "outfit": "wearing a red leather jacket",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 39,
+   "sent": "laughs",
+   "kind": "action",
+   "chunks": 4,
+   "outfit": "wearing a red leather jacket",
+   "scene": "standing in front of a plain light-grey studio backdrop, soft even light"
+  },
+  {
+   "chunk": 47,
+   "sent": "in a sunny park",
+   "kind": "scene",
+   "chunks": null,
+   "outfit": "wearing a red leather jacket",
+   "scene": "in a sunny park"
+  },
+  {
+   "chunk": 55,
+   "sent": "claps her hands",
+   "kind": "action",
+   "chunks": 4,
+   "outfit": "wearing a red leather jacket",
+   "scene": "in a sunny park"
+  },
+  {
+   "chunk": 63,
+   "sent": "crosses her arms",
+   "kind": "action",
+   "chunks": 5,
+   "outfit": "wearing a red leather jacket",
+   "scene": "in a sunny park"
+  },
+  {
+   "chunk": 71,
+   "sent": "waves at the camera with her right hand and smiles",
+   "kind": "action",
+   "chunks": 4,
+   "outfit": "wearing a red leather jacket",
+   "scene": "in a sunny park"
+  }
+ ],
+ "trace": [
+  {
+   "chunk": 0,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed and looks at the camera, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": null
+  },
+  {
+   "chunk": 1,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed and looks at the camera, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": null
+  },
+  {
+   "chunk": 2,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed and looks at the camera, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 3,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed and looks at the camera, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 4,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed and looks at the camera, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 5,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, waves at the camera with her right hand and smiles, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 6,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, waves at the camera with her right hand and smiles, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 7,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, waves at the camera with her right hand and smiles, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 8,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, waves at the camera with her right hand and smiles, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 9,
+   "phase": "neutral",
+   "soft": true,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 10,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 11,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 12,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 13,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, nods twice, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 14,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, nods twice, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 15,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, nods twice, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 16,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, nods twice, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 17,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, nods twice, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 18,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, nods twice, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 19,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 20,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 21,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 22,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 16.0
+  },
+  {
+   "chunk": 23,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 24,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 25,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 26,
+   "phase": "hold",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, keeps waving, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 27,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 28,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 29,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 30,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a chunky mustard-yellow knit sweater and small gold hoop earrings, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 31,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 32,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 33,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.63
+  },
+  {
+   "chunk": 34,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 35,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 36,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 37,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 38,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 39,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, laughs, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 40,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, laughs, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 41,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, laughs, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 42,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, laughs, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 43,
+   "phase": "neutral",
+   "soft": true,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 44,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 45,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 46,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, standing in front of a plain light-grey studio backdrop, soft even light, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 47,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 48,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 15.3
+  },
+  {
+   "chunk": 49,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 50,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 51,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 52,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 53,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 54,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 55,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, claps her hands, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 56,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, claps her hands, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 57,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, claps her hands, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 58,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, claps her hands, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 59,
+   "phase": "neutral",
+   "soft": true,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 60,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 61,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 62,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 63,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, crosses her arms, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 64,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, crosses her arms, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 65,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, crosses her arms, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 66,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, crosses her arms, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 67,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, crosses her arms, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 68,
+   "phase": "neutral",
+   "soft": true,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 69,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 70,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 71,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, waves at the camera with her right hand and smiles, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 72,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, waves at the camera with her right hand and smiles, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 73,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, waves at the camera with her right hand and smiles, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 74,
+   "phase": "action",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, waves at the camera with her right hand and smiles, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 75,
+   "phase": "neutral",
+   "soft": true,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 76,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 77,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 78,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 79,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  },
+  {
+   "chunk": 80,
+   "phase": "neutral",
+   "soft": false,
+   "prompt": "A realistic video of a woman in her late 20s with shoulder-length wavy copper-auburn hair, prominent freckles, bright green eyes, wearing a red leather jacket, stands relaxed in a neutral stance with their arms resting at their sides, looking at the camera with a calm expression, breathing gently, in a sunny park, waist-up shot, static camera.",
+   "frame_rate": 14.76
+  }
+ ]
+}

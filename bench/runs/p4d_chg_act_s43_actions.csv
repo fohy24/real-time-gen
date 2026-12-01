@@ -1,0 +1,4 @@
+action,sent,t0,dur,success,onset_s,peak,release_s,motion
+wave,wave,16.31,3.0,1,0.44,0.06,0.69,0.19
+laugh,laugh,35.06,3.0,1,0.25,0.25,0.0,0.08
+arms_crossed,cross your arms,54.56,3.75,0,,0.1,,0.34

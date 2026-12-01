@@ -1,0 +1,55 @@
+{
+ "sends": [
+  [
+   0.0,
+   "stands relaxed and looks at the camera"
+  ],
+  [
+   4.0036,
+   "wave"
+  ],
+  [
+   11.0027,
+   "nod"
+  ],
+  [
+   18.0029,
+   "laugh"
+  ],
+  [
+   25.0025,
+   "look to the left"
+  ],
+  [
+   32.0029,
+   "cross your arms"
+  ],
+  [
+   39.0026,
+   "clap your hands"
+  ],
+  [
+   46.0034,
+   "point to the left"
+  ],
+  [
+   53.0025,
+   "shrug"
+  ],
+  [
+   60.0028,
+   "drink some coffee"
+  ],
+  [
+   67.0027,
+   "scratch your head"
+  ]
+ ],
+ "load": {
+  "height": 576,
+  "width": 320,
+  "vace_enabled": false,
+  "vace_context_scale": 1
+ },
+ "set": null
+}

@@ -1,0 +1,29 @@
+{
+ "tag": "e2e_B_3steps_nopacing",
+ "steps": [
+  1000,
+  667,
+  333
+ ],
+ "set": [
+  "rtg_pacing=false"
+ ],
+ "seconds": 60.0,
+ "sends": 14,
+ "ttff_s": 5.138,
+ "frames": 948,
+ "fps": 15.79,
+ "gap_median_ms": 63.3,
+ "gap_p95_ms": 67.1,
+ "gap_max_ms": 91.1,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  15.9,
+  15.7,
+  15.7,
+  15.9,
+  15.8,
+  15.8
+ ]
+}

@@ -1,0 +1,9 @@
+action,sent,t0,dur,success,onset_s,peak,release_s,motion
+look,stands relaxed and looks at the camera,0.0,3.56,0,,1.7,,0.03
+wave,waves at the camera with her right hand and smiles,3.56,3.0,1,0.81,0.15,0.0,0.18
+nod,nods twice,9.56,4.5,0,,1.52,,0.03
+wave,keeps waving,14.06,6.0,1,0.69,0.14,,0.13
+laugh,laughs,29.06,3.0,0,,0.1,0.0,0.08
+clap,claps her hands,41.06,3.0,1,1.12,0.11,,0.16
+arms_crossed,crosses her arms,47.06,3.75,1,1.75,0.64,,0.12
+wave,waves at the camera with her right hand and smiles,53.06,3.0,1,0.38,0.06,,0.13

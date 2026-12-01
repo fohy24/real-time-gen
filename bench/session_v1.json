@@ -1,0 +1,18 @@
+{
+  "name": "session_v1",
+  "description": "Phase 1 action vocabulary for a waist-up, static-camera character: idle, then 10 actions of 4 s each, looped. Pronoun-neutral so it works for any character package. Durations are rounded to whole 12-frame chunks at 16 fps (4 s -> 5 chunks, 8 s -> 11 chunks).",
+  "loop": true,
+  "steps": [
+    {"name": "idle", "seconds": 8, "action": "stands relaxed and looks at the camera with a calm expression, breathing gently"},
+    {"name": "wave", "seconds": 4, "action": "waves at the camera with their right hand raised to shoulder height and smiles"},
+    {"name": "nod", "seconds": 4, "action": "nods slowly in agreement with a small smile"},
+    {"name": "laugh", "seconds": 4, "action": "laughs heartily, eyes squinting, head tilting back slightly"},
+    {"name": "look_left", "seconds": 4, "action": "turns their head to look towards the left side of the frame, then back at the camera"},
+    {"name": "arms_crossed", "seconds": 4, "action": "crosses their arms over their chest and raises one eyebrow"},
+    {"name": "clap", "seconds": 4, "action": "claps their hands together several times in front of their chest, smiling"},
+    {"name": "point_left", "seconds": 4, "action": "points towards the left side of the frame with their right hand"},
+    {"name": "shrug", "seconds": 4, "action": "shrugs their shoulders with palms turned up and a puzzled expression"},
+    {"name": "drink", "seconds": 4, "action": "lifts a white ceramic mug with both hands and takes a sip", "harder": true},
+    {"name": "scratch_head", "seconds": 4, "action": "scratches the back of their head with one hand, looking unsure", "harder": true}
+  ]
+}

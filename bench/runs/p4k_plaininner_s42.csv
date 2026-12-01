@@ -1,0 +1,84 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,747.7,12.04,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.259
+1,12,468.4,25.62,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.277
+2,12,568.7,21.1,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.285
+3,12,686.6,17.48,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.286
+4,12,660.7,18.16,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.287
+5,12,679.7,17.66,3.56,stands relaxed and looks at the camera,neutral,1,none,idle,1,6.291
+6,12,867.1,13.84,4.31,wearing a red leather jacket,action,0,drop,action,1,6.299
+7,12,656.6,18.28,5.06,wearing a red leather jacket,action,0,drop,action,0,6.295
+8,12,652.9,18.38,5.81,wearing a red leather jacket,action,0,drop,action,0,6.296
+9,12,665.8,18.02,6.56,wearing a red leather jacket,action,0,drop,action,0,6.298
+10,12,647.0,18.55,7.31,wearing a red leather jacket,action,0,drop,action,0,6.3
+11,12,678.5,17.68,8.06,wearing a red leather jacket,action,0,drop,action,0,6.301
+12,12,1058.7,11.33,8.81,wearing a red leather jacket,release,0,refresh,release,1,6.311
+13,12,627.0,19.14,9.56,wearing a red leather jacket,release,0,none,release,0,6.309
+14,12,803.3,14.94,10.31,wearing a red leather jacket,neutral,1,none,idle,1,6.319
+15,12,634.6,18.91,11.06,wearing a red leather jacket,neutral,0,none,idle,0,6.317
+16,12,629.1,19.08,11.81,wearing a red leather jacket,neutral,0,none,idle,0,6.319
+17,12,638.3,18.8,12.56,wearing a red leather jacket,neutral,0,none,idle,0,6.295
+18,12,654.9,18.32,13.31,wearing a red leather jacket,neutral,0,none,idle,0,6.296
+19,12,613.9,19.55,14.06,wearing a red leather jacket,neutral,0,none,idle,0,6.297
+20,12,601.2,19.96,14.81,wearing a red leather jacket,neutral,0,none,idle,0,6.298
+21,12,599.3,20.02,15.56,wearing a red leather jacket,neutral,0,none,idle,0,6.3
+22,12,1021.8,11.74,16.31,wave,action,0,none,action,1,6.309
+23,12,650.7,18.44,17.06,wave,action,0,none,action,0,6.306
+24,12,639.3,18.77,17.81,wave,action,0,none,action,0,6.309
+25,12,664.1,18.07,18.56,wave,action,0,none,action,0,6.31
+26,12,847.0,14.17,19.31,wave,release,0,none,release,1,6.316
+27,12,623.9,19.23,20.06,wave,release,0,none,release,0,6.313
+28,12,620.1,19.35,20.81,wave,neutral,1,none,idle,1,6.319
+29,12,640.9,18.72,21.56,wave,neutral,0,none,idle,0,6.316
+30,12,673.2,17.83,22.31,wave,neutral,0,none,idle,0,6.318
+31,12,1026.5,11.69,23.06,in a sunny park,neutral,0,drop,idle,1,6.327
+32,12,650.0,18.46,23.81,in a sunny park,neutral,0,drop,idle,0,6.325
+33,12,689.8,17.4,24.56,in a sunny park,neutral,0,drop,idle,0,6.327
+34,12,682.3,17.59,25.31,in a sunny park,neutral,0,drop,idle,0,6.302
+35,12,678.6,17.68,26.06,in a sunny park,neutral,0,drop,idle,0,6.304
+36,12,650.3,18.45,26.81,in a sunny park,neutral,0,drop,idle,0,6.305
+37,12,684.3,17.54,27.56,in a sunny park,neutral,0,refresh,idle,0,6.306
+38,12,630.6,19.03,28.31,in a sunny park,neutral,0,none,idle,0,6.307
+39,12,623.4,19.25,29.06,in a sunny park,neutral,0,none,idle,0,6.308
+40,12,629.4,19.07,29.81,in a sunny park,neutral,0,none,idle,0,6.31
+41,12,675.0,17.78,30.56,in a sunny park,neutral,0,none,idle,0,6.312
+42,12,614.8,19.52,31.31,in a sunny park,neutral,0,none,idle,0,6.313
+43,12,650.6,18.44,32.06,in a sunny park,neutral,0,none,idle,0,6.315
+44,12,668.6,17.95,32.81,in a sunny park,neutral,0,none,idle,0,6.317
+45,12,664.7,18.05,33.56,in a sunny park,neutral,0,none,idle,0,6.318
+46,12,635.3,18.89,34.31,in a sunny park,neutral,0,none,idle,0,6.32
+47,12,998.6,12.02,35.06,laugh,action,0,none,action,1,6.33
+48,12,611.7,19.62,35.81,laugh,action,0,none,action,0,6.327
+49,12,642.4,18.68,36.56,laugh,action,0,none,action,0,6.329
+50,12,627.1,19.14,37.31,laugh,action,0,none,action,0,6.33
+51,12,609.6,19.68,38.06,laugh,neutral,1,none,idle,1,6.311
+52,12,603.5,19.88,38.81,laugh,neutral,0,none,idle,0,6.308
+53,12,600.4,19.99,39.56,laugh,neutral,0,none,idle,0,6.309
+54,12,605.8,19.81,40.31,laugh,neutral,0,none,idle,0,6.31
+55,12,604.0,19.87,41.06,laugh,neutral,0,none,idle,0,6.311
+56,12,601.0,19.97,41.81,laugh,neutral,0,none,idle,0,6.313
+57,12,825.7,14.53,42.56,wearing a blue denim shirt,action,0,drop,action,1,6.322
+58,12,691.3,17.36,43.31,wearing a blue denim shirt,action,0,drop,action,0,6.319
+59,12,650.6,18.44,44.06,wearing a blue denim shirt,action,0,drop,action,0,6.321
+60,12,670.9,17.89,44.81,wearing a blue denim shirt,action,0,drop,action,0,6.323
+61,12,668.4,17.95,45.56,wearing a blue denim shirt,action,0,drop,action,0,6.325
+62,12,687.6,17.45,46.31,wearing a blue denim shirt,action,0,drop,action,0,6.326
+63,12,817.6,14.68,47.06,wearing a blue denim shirt,release,0,refresh,release,1,6.337
+64,12,612.6,19.59,47.81,wearing a blue denim shirt,release,0,none,release,0,6.333
+65,12,722.2,16.62,48.56,wearing a blue denim shirt,neutral,1,none,idle,1,6.343
+66,12,672.6,17.84,49.31,wearing a blue denim shirt,neutral,0,none,idle,0,6.341
+67,12,628.9,19.08,50.06,wearing a blue denim shirt,neutral,0,none,idle,0,6.343
+68,12,618.2,19.41,50.81,wearing a blue denim shirt,neutral,0,none,idle,0,6.319
+69,12,619.7,19.36,51.56,wearing a blue denim shirt,neutral,0,none,idle,0,6.32
+70,12,657.7,18.24,52.31,wearing a blue denim shirt,neutral,0,none,idle,0,6.321
+71,12,678.3,17.69,53.06,wearing a blue denim shirt,neutral,0,none,idle,0,6.322
+72,12,616.5,19.46,53.81,wearing a blue denim shirt,neutral,0,none,idle,0,6.323
+73,12,842.2,14.25,54.56,cross your arms,action,0,none,action,1,6.333
+74,12,645.4,18.59,55.31,cross your arms,action,0,none,action,0,6.33
+75,12,612.5,19.59,56.06,cross your arms,action,0,none,action,0,6.332
+76,12,651.2,18.43,56.81,cross your arms,action,0,none,action,0,6.333
+77,12,661.8,18.13,57.56,cross your arms,action,0,none,action,0,6.335
+78,12,805.5,14.9,58.31,cross your arms,release,0,none,release,1,6.344
+79,12,658.3,18.23,59.06,cross your arms,release,0,none,release,0,6.342
+80,12,665.7,18.03,59.81,cross your arms,neutral,1,none,idle,1,6.347
+81,12,670.0,17.91,60.56,cross your arms,neutral,0,none,idle,0,6.346
+82,12,659.2,18.2,61.31,cross your arms,neutral,0,none,idle,0,6.348

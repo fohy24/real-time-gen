@@ -1,0 +1,42 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,11753.6,0.77,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.203
+1,12,519.3,23.11,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.203
+2,12,567.5,21.15,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.204
+3,12,742.2,16.17,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.206
+4,12,708.4,16.94,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.208
+5,12,709.9,16.9,3.56,stands relaxed and looks at the camera,neutral,1,none,idle,1,6.213
+6,12,1006.1,11.93,4.31,waves at the camera with her right hand and smiles,action,0,none,action,1,6.219
+7,12,764.5,15.7,5.06,waves at the camera with her right hand and smiles,action,0,none,action,0,6.217
+8,12,776.1,15.46,5.81,waves at the camera with her right hand and smiles,action,0,none,action,0,6.219
+9,12,755.2,15.89,6.56,waves at the camera with her right hand and smiles,action,0,none,action,0,6.22
+10,12,814.3,14.74,7.31,waves at the camera with her right hand and smiles,neutral,1,none,idle,1,6.226
+11,12,919.4,13.05,8.06,nods twice,action,0,none,action,1,6.233
+12,12,701.7,17.1,8.81,nods twice,action,0,none,action,0,6.229
+13,12,740.0,16.22,9.56,nods twice,action,0,none,action,0,6.231
+14,12,738.5,16.25,10.31,nods twice,action,0,none,action,0,6.232
+15,12,683.8,17.55,11.06,nods twice,action,0,none,action,0,6.235
+16,12,690.1,17.39,11.81,nods twice,action,0,none,action,0,6.236
+17,12,881.6,13.61,12.56,laughs,action,0,none,action,1,6.217
+18,12,666.3,18.01,13.31,laughs,action,0,none,action,0,6.214
+19,12,666.3,18.01,14.06,laughs,action,0,none,action,0,6.216
+20,12,664.8,18.05,14.81,laughs,action,0,none,action,0,6.218
+21,12,683.7,17.55,15.56,laughs,neutral,1,none,idle,1,6.225
+22,12,891.6,13.46,16.31,turn your head to the left,action,0,none,action,1,6.229
+23,12,689.6,17.4,17.06,turn your head to the left,action,0,none,action,0,6.228
+24,12,729.8,16.44,17.81,turn your head to the left,action,0,none,action,0,6.23
+25,12,685.8,17.5,18.56,turn your head to the left,action,0,none,action,0,6.231
+26,12,684.0,17.54,19.31,turn your head to the left,action,0,none,action,0,6.233
+27,12,885.7,13.55,20.06,crosses her arms,action,0,none,action,1,6.243
+28,12,674.8,17.78,20.81,crosses her arms,action,0,none,action,0,6.241
+29,12,678.1,17.7,21.56,crosses her arms,action,0,none,action,0,6.242
+30,12,684.8,17.52,22.31,crosses her arms,action,0,none,action,0,6.244
+31,12,676.9,17.73,23.06,crosses her arms,action,0,none,action,0,6.246
+32,12,683.1,17.57,23.81,crosses her arms,neutral,1,none,idle,1,6.252
+33,12,921.4,13.02,24.56,claps her hands,action,0,none,action,1,6.258
+34,12,744.5,16.12,25.31,claps her hands,action,0,none,action,0,6.226
+35,12,734.4,16.34,26.06,claps her hands,action,0,none,action,0,6.228
+36,12,728.5,16.47,26.81,claps her hands,action,0,none,action,0,6.229
+37,12,705.6,17.01,27.56,claps her hands,neutral,1,none,idle,1,6.236
+38,12,930.7,12.89,28.31,points to the left,action,0,none,action,1,6.239
+39,12,670.6,17.89,29.06,points to the left,action,0,none,action,0,6.238
+40,12,690.5,17.38,29.81,points to the left,action,0,none,action,0,6.24

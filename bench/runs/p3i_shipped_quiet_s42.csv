@@ -1,0 +1,82 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,648.2,13.89,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.199
+1,12,414.2,28.97,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.198
+2,12,446.2,26.89,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.2
+3,12,508.5,23.6,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.202
+4,12,570.2,21.05,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.203
+5,12,590.0,20.34,3.56,stands relaxed and looks at the camera,neutral,1,none,idle,1,6.209
+6,12,732.5,16.38,4.31,waves at the camera with her right hand and smiles,action,0,none,action,1,6.214
+7,12,546.4,21.96,5.06,waves at the camera with her right hand and smiles,action,0,none,action,0,6.212
+8,12,543.4,22.08,5.81,waves at the camera with her right hand and smiles,action,0,none,action,0,6.213
+9,12,546.7,21.95,6.56,waves at the camera with her right hand and smiles,action,0,none,action,0,6.216
+10,12,551.0,21.78,7.31,waves at the camera with her right hand and smiles,neutral,1,none,idle,1,6.221
+11,12,730.6,16.43,8.06,nods twice,action,0,none,action,1,6.227
+12,12,547.8,21.91,8.81,nods twice,action,0,none,action,0,6.223
+13,12,545.0,22.02,9.56,nods twice,action,0,none,action,0,6.226
+14,12,546.0,21.98,10.31,nods twice,action,0,none,action,0,6.227
+15,12,544.4,22.04,11.06,nods twice,action,0,none,action,0,6.23
+16,12,545.0,22.02,11.81,nods twice,action,0,none,action,0,6.231
+17,12,730.4,16.43,12.56,laughs,action,0,none,action,1,6.215
+18,12,549.9,21.82,13.31,laughs,action,0,none,action,0,6.21
+19,12,561.5,21.37,14.06,laughs,action,0,none,action,0,6.213
+20,12,556.8,21.55,14.81,laughs,action,0,none,action,0,6.212
+21,12,561.5,21.37,15.56,laughs,neutral,1,none,idle,1,6.22
+22,12,750.0,16.0,16.31,turn your head to the left,action,0,none,action,1,6.224
+23,12,555.8,21.59,17.06,turn your head to the left,action,0,none,action,0,6.223
+24,12,558.5,21.49,17.81,turn your head to the left,action,0,none,action,0,6.224
+25,12,558.5,21.48,18.56,turn your head to the left,action,0,none,action,0,6.227
+26,12,553.5,21.68,19.31,turn your head to the left,action,0,none,action,0,6.227
+27,12,740.7,16.2,20.06,crosses her arms,action,0,none,action,1,6.239
+28,12,548.5,21.88,20.81,crosses her arms,action,0,none,action,0,6.236
+29,12,551.4,21.76,21.56,crosses her arms,action,0,none,action,0,6.239
+30,12,551.7,21.75,22.31,crosses her arms,action,0,none,action,0,6.239
+31,12,550.8,21.79,23.06,crosses her arms,action,0,none,action,0,6.242
+32,12,554.9,21.62,23.81,crosses her arms,neutral,1,none,idle,1,6.246
+33,12,735.2,16.32,24.56,claps her hands,action,0,none,action,1,6.253
+34,12,553.1,21.69,25.31,claps her hands,action,0,none,action,0,6.222
+35,12,548.1,21.89,26.06,claps her hands,action,0,none,action,0,6.225
+36,12,549.5,21.84,26.81,claps her hands,action,0,none,action,0,6.223
+37,12,548.4,21.88,27.56,claps her hands,neutral,1,none,idle,1,6.232
+38,12,738.6,16.25,28.31,points to the left,action,0,none,action,1,6.235
+39,12,553.6,21.67,29.06,points to the left,action,0,none,action,0,6.235
+40,12,553.2,21.69,29.81,points to the left,action,0,none,action,0,6.235
+41,12,547.5,21.92,30.56,points to the left,action,0,none,action,0,6.238
+42,12,552.6,21.72,31.31,points to the left,neutral,1,none,idle,1,6.243
+43,12,735.3,16.32,32.06,shrugs,action,0,none,action,1,6.25
+44,12,547.1,21.93,32.81,shrugs,action,0,none,action,0,6.245
+45,12,546.3,21.96,33.56,shrugs,action,0,none,action,0,6.249
+46,12,554.4,21.65,34.31,shrugs,neutral,1,none,idle,1,6.253
+47,12,548.1,21.89,35.06,shrugs,neutral,0,none,idle,0,6.251
+48,12,548.2,21.89,35.81,shrugs,neutral,0,none,idle,0,6.251
+49,12,733.4,16.36,36.56,drinks from a white ceramic mug,action,0,none,action,1,6.263
+50,12,544.3,22.05,37.31,drinks from a white ceramic mug,action,0,none,action,0,6.259
+51,12,545.7,21.99,38.06,drinks from a white ceramic mug,action,0,none,action,0,6.236
+52,12,544.0,22.06,38.81,drinks from a white ceramic mug,action,0,none,action,0,6.236
+53,12,545.2,22.01,39.56,drinks from a white ceramic mug,action,0,none,action,0,6.238
+54,12,732.0,16.39,40.31,scratches her head,action,0,none,action,1,6.247
+55,12,545.1,22.02,41.06,scratches her head,action,0,none,action,0,6.245
+56,12,544.9,22.02,41.81,scratches her head,action,0,none,action,0,6.246
+57,12,545.2,22.01,42.56,scratches her head,action,0,none,action,0,6.248
+58,12,544.4,22.04,43.31,scratches her head,action,0,none,action,0,6.25
+59,12,685.9,17.49,44.06,waves at the camera with her right hand and smiles,action,0,none,action,1,6.255
+60,12,543.7,22.07,44.81,waves at the camera with her right hand and smiles,action,0,none,action,0,6.252
+61,12,546.6,21.95,45.56,waves at the camera with her right hand and smiles,action,0,none,action,0,6.254
+62,12,547.4,21.92,46.31,waves at the camera with her right hand and smiles,action,0,none,action,0,6.255
+63,12,552.8,21.71,47.06,waves at the camera with her right hand and smiles,neutral,1,none,idle,1,6.262
+64,12,550.1,21.81,47.81,waves at the camera with her right hand and smiles,neutral,0,none,idle,0,6.26
+65,12,685.4,17.51,48.56,nods twice,action,0,none,action,1,6.265
+66,12,547.9,21.9,49.31,nods twice,action,0,none,action,0,6.263
+67,12,547.8,21.91,50.06,nods twice,action,0,none,action,0,6.265
+68,12,545.1,22.01,50.81,nods twice,action,0,none,action,0,6.24
+69,12,545.8,21.99,51.56,nods twice,action,0,none,action,0,6.241
+70,12,688.6,17.43,52.31,laughs,action,0,none,action,1,6.246
+71,12,550.1,21.81,53.06,laughs,action,0,none,action,0,6.244
+72,12,563.3,21.3,53.81,laughs,action,0,none,action,0,6.245
+73,12,567.7,21.14,54.56,laughs,action,0,none,action,0,6.247
+74,12,570.4,21.04,55.31,laughs,neutral,1,none,idle,1,6.252
+75,12,755.9,15.88,56.06,turn your head to the right,action,0,none,action,1,6.26
+76,12,558.3,21.49,56.81,turn your head to the right,action,0,none,action,0,6.256
+77,12,559.2,21.46,57.56,turn your head to the right,action,0,none,action,0,6.258
+78,12,557.4,21.53,58.31,turn your head to the right,action,0,none,action,0,6.26
+79,12,556.6,21.56,59.06,turn your head to the right,action,0,none,action,0,6.261
+80,12,559.5,21.45,59.81,turn your head to the right,neutral,1,none,idle,1,6.267

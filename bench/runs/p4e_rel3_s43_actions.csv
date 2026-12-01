@@ -1,0 +1,7 @@
+action,sent,t0,dur,success,onset_s,peak,release_s,motion
+arms_crossed,cross your arms,3.56,3.75,1,0.31,0.76,3.5,0.07
+clap,clap your hands,13.31,3.0,0,,0.35,0.0,0.17
+arms_crossed,cross your arms,23.06,3.75,1,0.5,0.8,5.19,0.06
+drink,drink some coffee,33.56,4.5,1,0.44,0.46,1.31,0.17
+arms_crossed,cross your arms,45.56,3.75,1,0.25,0.85,0.88,0.07
+wave,wave,55.31,3.0,1,0.5,0.2,0.5,0.25

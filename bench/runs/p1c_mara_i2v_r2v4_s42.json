@@ -1,0 +1,58 @@
+{
+  "tag": "p1c_mara_i2v_r2v4_s42",
+  "aborted": false,
+  "pipeline": "longlive",
+  "width": 320,
+  "height": 576,
+  "vae": "lighttae",
+  "quant": "none",
+  "steps": "default",
+  "vace": true,
+  "first_frame": "/mnt/c/git/projects/real-time-gen/characters/mara/ref_320x576.png",
+  "character": "mara",
+  "session": "session_v1",
+  "r2v_every": 4,
+  "seed": 42,
+  "lora": null,
+  "merge_builtin_lora": true,
+  "chunks": 161,
+  "frames": 1929,
+  "frames_per_chunk": 12,
+  "gen_fps": 13.41,
+  "chunk_p50_ms": 730.0,
+  "chunk_p95_ms": 1006.2,
+  "ttff_cold_s": 5.635,
+  "ttff_warm_s": 0.933,
+  "switch_ms_median": 1255.4,
+  "load_s": 97.2,
+  "torch_peak_alloc_gib": 7.65,
+  "torch_peak_reserved_gib": 8.36,
+  "smi_used_before_mib": 2464,
+  "smi_used_loaded_mib": 7596,
+  "smi_used_peak_mib": 11546,
+  "te_mode": "bank",
+  "te_swaps": 0,
+  "te_swap_s_median": null,
+  "mem_stages": [
+    {
+      "stage": "loaded",
+      "alloc_gib": 10.31,
+      "reserved_gib": 10.98,
+      "smi_used_mib": 13993
+    },
+    {
+      "stage": "text_encoder_parked",
+      "alloc_gib": 4.08,
+      "reserved_gib": 4.73,
+      "smi_used_mib": 7596
+    },
+    {
+      "stage": "after_first_chunk",
+      "alloc_gib": 5.75,
+      "reserved_gib": 7.17,
+      "smi_used_mib": 10098
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.9.1+cu128"
+}

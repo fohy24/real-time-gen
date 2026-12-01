@@ -1,0 +1,111 @@
+{
+  "tag": "p2a_anchor1_abs_s42",
+  "aborted": false,
+  "pipeline": "longlive",
+  "width": 320,
+  "height": 576,
+  "vae": "lighttae",
+  "quant": "none",
+  "steps": "default",
+  "vace": true,
+  "first_frame": "/mnt/c/git/projects/real-time-gen/characters/mara/ref_320x576.png",
+  "character": "mara",
+  "session": "session_v1",
+  "r2v_every": 0,
+  "seed": 42,
+  "lora": null,
+  "merge_builtin_lora": true,
+  "chunks": 161,
+  "frames": 1929,
+  "frames_per_chunk": 12,
+  "gen_fps": 13.69,
+  "chunk_p50_ms": 770.1,
+  "chunk_p95_ms": 840.7,
+  "ttff_cold_s": 4.843,
+  "ttff_warm_s": 0.988,
+  "switch_ms_median": 1301.8,
+  "load_s": 103.0,
+  "torch_peak_alloc_gib": 7.79,
+  "torch_peak_reserved_gib": 8.46,
+  "smi_used_before_mib": 2220,
+  "smi_used_loaded_mib": 7969,
+  "smi_used_peak_mib": 11981,
+  "te_mode": "bank",
+  "te_swaps": 0,
+  "te_swap_s_median": null,
+  "mem_stages": [
+    {
+      "stage": "loaded",
+      "alloc_gib": 10.31,
+      "reserved_gib": 10.98,
+      "smi_used_mib": 14668
+    },
+    {
+      "stage": "text_encoder_parked",
+      "alloc_gib": 4.08,
+      "reserved_gib": 4.73,
+      "smi_used_mib": 7809
+    },
+    {
+      "stage": "identity_installed",
+      "alloc_gib": 4.22,
+      "reserved_gib": 4.88,
+      "smi_used_mib": 7969
+    },
+    {
+      "stage": "after_first_chunk",
+      "alloc_gib": 5.89,
+      "reserved_gib": 7.25,
+      "smi_used_mib": 10392
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.9.1+cu128",
+  "id_preset": "anchor1_abs",
+  "id_set": [],
+  "identity": {
+    "config": {
+      "enabled": true,
+      "sink_mode": "abs",
+      "sink_distance": 9,
+      "anchor_mode": "abs",
+      "anchor_distance": 9,
+      "anchor_gap": 0,
+      "anchors": "source",
+      "anchor_t": "all",
+      "anchor_in_cache_pass": true,
+      "anchor_drop_background": false,
+      "subject_tau": 0.5,
+      "dva": false,
+      "dva_alpha": 10.0,
+      "dva_gmin": 1.0,
+      "dva_gmax": 3.0,
+      "dva_bmax": 0.3,
+      "dva_lambda": 0.9,
+      "dva_tbase": 3,
+      "dva_target": 0.0,
+      "dva_yaw_max": 30.0,
+      "acg": false,
+      "acg_kappa": 4.0,
+      "acg_alpha": 0.25,
+      "acg_tau": 2.5,
+      "acg_tbase": 3,
+      "acg_warm": 5,
+      "acg_include_sink": true,
+      "acg_in_cache_pass": false,
+      "rope_table": 16384,
+      "force_hook": false
+    },
+    "anchors": [
+      {
+        "name": "source",
+        "reference": true,
+        "mask": true
+      }
+    ],
+    "hooked_layers": 30,
+    "anchor_mib": 126.6
+  },
+  "dva_G_mean": 1.0,
+  "dva_G_max": 1.0
+}

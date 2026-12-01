@@ -1,0 +1,62 @@
+chunk,frames,latency_ms,fps,t_s,sent,phase,soft,transition,action,switched,alloc_gib
+0,9,748.7,12.02,0.0,stands relaxed and looks at the camera,action,0,none,action,0,6.288
+1,12,487.5,24.61,0.56,stands relaxed and looks at the camera,action,0,none,action,0,6.307
+2,12,527.4,22.75,1.31,stands relaxed and looks at the camera,action,0,none,action,0,6.313
+3,12,580.8,20.66,2.06,stands relaxed and looks at the camera,action,0,none,action,0,6.313
+4,12,584.2,20.54,2.81,stands relaxed and looks at the camera,action,0,none,action,0,6.314
+5,12,587.4,20.43,3.56,stands relaxed and looks at the camera,neutral,1,none,idle,1,6.318
+6,12,731.3,16.41,4.31,point to the left,action,0,none,action,1,6.322
+7,12,590.7,20.31,5.06,point to the left,action,0,none,action,0,6.316
+8,12,584.4,20.53,5.81,point to the left,action,0,none,action,0,6.319
+9,12,582.9,20.59,6.56,point to the left,action,0,none,action,0,6.32
+10,12,724.3,16.57,7.31,point to the left,release,0,none,release,1,6.327
+11,12,586.4,20.46,8.06,point to the left,release,0,none,release,0,6.324
+12,12,641.7,18.7,8.81,point to the left,neutral,1,none,idle,1,6.331
+13,12,567.7,21.14,9.56,point to the left,neutral,0,none,idle,0,6.327
+14,12,575.1,20.87,10.31,point to the left,neutral,0,none,idle,0,6.329
+15,12,705.3,17.01,11.06,point to the right,action,0,none,action,1,6.334
+16,12,555.7,21.59,11.81,point to the right,action,0,none,action,0,6.333
+17,12,562.0,21.35,12.56,point to the right,action,0,none,action,0,6.308
+18,12,551.7,21.75,13.31,point to the right,action,0,none,action,0,6.31
+19,12,702.4,17.08,14.06,point to the right,release,0,none,release,1,6.314
+20,12,566.7,21.18,14.81,point to the right,release,0,none,release,0,6.312
+21,12,563.5,21.29,15.56,point to the right,neutral,1,none,idle,1,6.318
+22,12,553.5,21.68,16.31,point to the right,neutral,0,none,idle,0,6.316
+23,12,542.4,22.12,17.06,point to the right,neutral,0,none,idle,0,6.317
+24,12,557.7,21.52,17.81,point to the right,neutral,0,none,idle,0,6.319
+25,12,685.1,17.51,18.56,point to the left,action,0,none,action,1,6.323
+26,12,564.7,21.25,19.31,point to the left,action,0,none,action,0,6.321
+27,12,564.2,21.27,20.06,point to the left,action,0,none,action,0,6.323
+28,12,562.7,21.32,20.81,point to the left,action,0,none,action,0,6.325
+29,12,698.2,17.19,21.56,point to the left,release,0,none,release,1,6.33
+30,12,563.9,21.28,22.31,point to the left,release,0,none,release,0,6.328
+31,12,563.3,21.3,23.06,point to the left,neutral,1,none,idle,1,6.334
+32,12,567.8,21.14,23.81,point to the left,neutral,0,none,idle,0,6.332
+33,12,564.1,21.27,24.56,point to the left,neutral,0,none,idle,0,6.333
+34,12,689.1,17.41,25.31,point to the right,action,0,none,action,1,6.312
+35,12,560.5,21.41,26.06,point to the right,action,0,none,action,0,6.308
+36,12,557.7,21.52,26.81,point to the right,action,0,none,action,0,6.31
+37,12,555.7,21.6,27.56,point to the right,action,0,none,action,0,6.311
+38,12,693.3,17.31,28.31,point to the right,release,0,none,release,1,6.318
+39,12,564.0,21.28,29.06,point to the right,release,0,none,release,0,6.315
+40,12,563.3,21.3,29.81,point to the right,neutral,1,none,idle,1,6.32
+41,12,564.0,21.28,30.56,point to the right,neutral,0,none,idle,0,6.317
+42,12,563.9,21.28,31.31,point to the right,neutral,0,none,idle,0,6.319
+43,12,701.6,17.1,32.06,point at the camera,action,0,none,action,1,6.324
+44,12,561.7,21.36,32.81,point at the camera,action,0,none,action,0,6.322
+45,12,551.6,21.75,33.56,point at the camera,action,0,none,action,0,6.324
+46,12,566.4,21.19,34.31,point at the camera,action,0,none,action,0,6.326
+47,12,700.2,17.14,35.06,point at the camera,release,0,none,release,1,6.331
+48,12,565.3,21.23,35.81,point at the camera,release,0,none,release,0,6.33
+49,12,564.2,21.27,36.56,point at the camera,neutral,1,none,idle,1,6.334
+50,12,564.2,21.27,37.31,point at the camera,neutral,0,none,idle,0,6.333
+51,12,567.8,21.14,38.06,point at the camera,neutral,0,none,idle,0,6.308
+52,12,559.4,21.45,38.81,point at the camera,neutral,0,none,idle,0,6.31
+53,12,699.8,17.15,39.56,point to the left,action,0,none,action,1,6.314
+54,12,566.7,21.18,40.31,point to the left,action,0,none,action,0,6.312
+55,12,563.8,21.29,41.06,point to the left,action,0,none,action,0,6.313
+56,12,564.3,21.26,41.81,point to the left,action,0,none,action,0,6.314
+57,12,718.9,16.69,42.56,point to the left,release,0,none,release,1,6.321
+58,12,580.7,20.66,43.31,point to the left,release,0,none,release,0,6.319
+59,12,584.4,20.53,44.06,point to the left,neutral,1,none,idle,1,6.323
+60,12,577.9,20.77,44.81,point to the left,neutral,0,none,idle,0,6.321

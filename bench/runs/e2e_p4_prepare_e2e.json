@@ -1,0 +1,29 @@
+{
+ "tag": "e2e_p4_prepare",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": null,
+ "seconds": 75.0,
+ "sends": 10,
+ "ttff_s": 0.93,
+ "frames": 2333,
+ "fps": 31.1,
+ "gap_median_ms": 32.3,
+ "gap_p95_ms": 37.0,
+ "gap_max_ms": 100.0,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  30.8,
+  31.2,
+  31.2,
+  31.1,
+  31.1,
+  31.2,
+  31.1
+ ]
+}

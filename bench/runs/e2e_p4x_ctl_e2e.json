@@ -1,0 +1,31 @@
+{
+ "tag": "e2e_p4x_ctl",
+ "steps": [
+  1000,
+  750,
+  500,
+  250
+ ],
+ "set": [
+  "output_sinks={\"ndi\":{\"enabled\":true,\"name\":\"rtg-character\"}}"
+ ],
+ "seconds": 75.0,
+ "sends": 10,
+ "ttff_s": 0.839,
+ "frames": 2339,
+ "fps": 31.18,
+ "gap_median_ms": 32.0,
+ "gap_p95_ms": 33.8,
+ "gap_max_ms": 56.8,
+ "stalls_over_150ms": 0,
+ "stall_time_s": 0.0,
+ "fps_per_10s": [
+  30.9,
+  30.9,
+  31.3,
+  31.3,
+  31.3,
+  31.2,
+  31.3
+ ]
+}
